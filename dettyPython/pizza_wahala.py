@@ -1,8 +1,6 @@
 
-number = int(print("Enter Number of guests: "))
-
-# print("Enter Number of guests: ")
-# number = int(input())
+print("Enter Number of guests: ")
+number = int(input())
 
 pizzaSize = 0
 pricePerBox = 0
