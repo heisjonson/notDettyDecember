@@ -6,7 +6,7 @@ import java.util.Scanner;
 			
 			Scanner input = new Scanner(System.in);
 			
-			//int count = 0;
+			int count = 0;
 			int number =0;
 			int [] numbers = new int [13];
 			
@@ -21,7 +21,7 @@ import java.util.Scanner;
 					System.out.println("Invalid Number try again");
 				}
 			
-			//count++;
+			count++;
 		
 			}
 				
