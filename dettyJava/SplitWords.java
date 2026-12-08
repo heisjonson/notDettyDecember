@@ -9,7 +9,7 @@ import java.util.Arrays;
 		
 		
 	}
-		
+	
 			public static String [] splitWord (String text){
 			int spaces = 0;
 			
