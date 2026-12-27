@@ -1,7 +1,7 @@
 public class ChristmasSong{
     public static void main(String[] args){
         
-        String [] day = {"First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth", "Tenth", "Eleventh", "Twelveth"}; 
+        String [] day = {"First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth", "Tenth", "Eleventh", "Twelth"}; 
         
         for(int index = 0; index < day.length; index++){
             System.out.printf("On the %s of Christmas, My true Love gave to me %n  ", day[index]);
@@ -17,7 +17,7 @@ public class ChristmasSong{
             case 9: System.out.println("Ten lords a-leaping,");
             case 8: System.out.println("Nine ladies dancing,");
             case 7: System.out.println("Eight maids a-milking,");
-            case 6: System.out.println("even swans a-swimming,");
+            case 6: System.out.println("Seven swans a-swimming,");
             case 5: System.out.println("Six geese a-laying,");
             case 4: System.out.println("Five golden rings,");
             case 3: System.out.println("Four calling birds,");
